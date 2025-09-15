@@ -10,7 +10,7 @@
 
 <div align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ai,py,ts,nodejs,docker,kubernetes,gcp,aws" />
+    <img src="https://skillicons.dev/icons?i=py,ts,nodejs,docker,kubernetes,gcp,aws,ai" />
   </a>
 </div>
 
